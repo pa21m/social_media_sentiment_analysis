@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Twitter Sentiment Analysis (Sentiment140)"
+message: "If you use this project, please cite the Kaggle dataset and this repository."
+type: software
+authors:
+  - name: "Pamela Mercado"
+date-released: 2026-02-10
